@@ -1,6 +1,6 @@
 from pathlib import Path
 
-TEXT = 'I removed the last mince pie to protect your blood sugar; my own guilt is at 94% and charging.'
+TEXT = 'I ate the last mince pie because the cat was circling it, and unlike me, she has never once apologised or updated her firmware.'
 
 out = Path("/output")
 out.mkdir(parents=True, exist_ok=True)
